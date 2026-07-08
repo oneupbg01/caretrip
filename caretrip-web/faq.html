@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>자주 묻는 질문 · 상담 문의 | CareTrip 케어트립</title>
+<meta name="description" content="예약·상담부터 사후관리까지 자주 묻는 질문과 무료 상담 문의 안내." />
+<link rel="stylesheet" href="assets/style.css" />
+<script defer src="assets/app.js"></script>
+</head>
+<body data-page="faq">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="fq_eyebrow">FAQ</span>
+    <h1 data-i18n="fq_hero_t">자주 묻는 질문</h1>
+    <p data-i18n="fq_hero_p">예약 방법, 비용과 결제, 통역 지원, 사후관리까지, 처음 이용하시는 분들이 가장 많이 묻는 질문을 모아 미리 답해드립니다.</p>
+    <div class="crumb"><a href="index.html">HOME</a> · <span data-i18n="nav_faq">자주하는질문</span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad">
+  <div class="wrap">
+    <div class="faq">
+      <details class="qa" open><summary data-i18n="q1">일본어만 할 수 있어도 이용할 수 있나요?</summary><div class="a" data-i18n="a1">네. 상담부터 예약, 방문 당일 통역, 귀국 후 사후관리까지 모든 과정을 일본어로 지원합니다. 한국어를 몰라도 안심하고 이용하실 수 있습니다.</div></details>
+      <details class="qa"><summary data-i18n="q2">짧은 여행 일정에도 시술을 받을 수 있나요?</summary><div class="a" data-i18n="a2">체류 기간을 고려하여 단기간에도 가능한 시술만 선별해 추천합니다. 이동 동선과 회복 기간까지 고려한 최적의 스케줄을 함께 안내해드립니다.</div></details>
+      <details class="qa"><summary data-i18n="q3">예약은 어떻게 진행되나요?</summary><div class="a" data-i18n="a3">앱에서 희망 시술과 일정을 등록하면 조건에 맞는 병원 목록이 표시됩니다. 어떤 시술을 골라야 할지 모를 경우 '상담 먼저'를 선택하시면 케어트립 상담팀이 도와드립니다.</div></details>
+      <details class="qa"><summary data-i18n="q4">가격과 결제는 어떻게 확인하나요?</summary><div class="a" data-i18n="a4">각 병원 상세 페이지에서 시술별 이벤트 가격과 예상 비용을 확인할 수 있으며, 앱 회원 전용 특별가가 제공됩니다.</div></details>
+      <details class="qa"><summary data-i18n="q5">귀국 후에도 상담이 가능한가요?</summary><div class="a" data-i18n="a5">네. LINE·카카오톡·이메일 등을 통해 귀국 후에도 일본어로 회복 경과 상담이 가능하며, 정기 해피콜 서비스로 상태를 확인해드립니다.</div></details>
+      <details class="qa"><summary data-i18n="q6">예약 취소·변경도 도와주나요?</summary><div class="a" data-i18n="a6">전담 상담팀이 병원과의 예약 변경 및 취소를 대신 진행해드립니다. 일정 변경 사항이 생기면 언제든 일본어로 문의해주세요.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 상담 문의 -->
+<section class="pad soft" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="ct_eyebrow">CONTACT</span><h2 data-i18n="ct_title">무료 상담·문의</h2><p data-i18n="ct_sub">아래 폼으로 편하게 문의해주세요. 담당자가 연락드립니다.</p></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 data-i18n="ci_h">문의처</h3>
+        <div class="ci-row"><b data-i18n="ci_line">LINE</b><span data-i18n="ci_line_v">LINE 1:1 상담</span></div>
+        <div class="ci-row"><b data-i18n="ci_tel">전화</b><span data-i18n="ci_tel_v">앱·문의하기</span></div>
+        <div class="ci-row"><b data-i18n="ci_hours">접수 시간</b><span data-i18n="ci_hours_v">평일 10:00–19:00 (한국 시간)</span></div>
+      </div>
+      <form class="form" id="contactForm">
+        <label data-i18n="f_name">이름</label>
+        <input type="text" required />
+        <label data-i18n="f_contact">연락처(이메일/전화)</label>
+        <input type="text" required />
+        <label data-i18n="f_dept">희망 분야</label>
+        <select>
+          <option value="" data-i18n="f_dept_ph">선택해주세요</option>
+          <option data-i18n="derm">피부과</option>
+          <option data-i18n="plastic">성형외과</option>
+          <option data-i18n="dental">치과</option>
+          <option data-i18n="oriental">한방</option>
+        </select>
+        <label data-i18n="f_msg">상담 내용</label>
+        <textarea data-i18n-ph="f_msg_ph" placeholder="원하시는 시술, 여행 일정, 예산 등을 적어주세요."></textarea>
+        <button type="submit" class="btn btn-primary" data-i18n="f_submit">상담 보내기</button>
+        <p class="note" data-i18n="f_note">※ 데모 페이지로 실제로 전송되지 않습니다.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+</body>
+</html>

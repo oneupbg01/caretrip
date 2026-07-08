@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ケアトリップ CareTrip | 韓国医療旅行のすべて</title>
+<meta name="description" content="韓国皮膚科や韓国整形外科のおすすめ情報をはじめ、韓国歯科・韓医院まで幅広くご紹介。日本語対応で初めての方でも安心してご予約いただけます。" />
+<meta name="keywords" content="韓国美容クリニック,韓国皮膚科,韓国整形外科 おすすめ,韓国歯科,韓国美容医療 おすすめ,ソウル美容クリニック,日本人向け韓国病院,韓国クリニック予約,韓国医療観光,日本語対応韓国病院" />
+<link rel="stylesheet" href="assets/style.css" />
+<script defer src="assets/app.js"></script>
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+
+<!-- HERO + CAROUSEL -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <div class="tag" data-i18n="hero_tag">한국 의료 여행의 모든 것</div>
+      <h1 data-i18n="hero_title">일본에서 한국으로,<br><span class="hl">안심 의료 여행</span>을 시작하세요.</h1>
+      <p class="lead" data-i18n="hero_lead">피부과·성형외과·치과·한방까지, 검증된 한국 병원과 인기 시술을 일본어로 연결하는 의료 여행 플랫폼. 병원 검색부터 예약·통역·사후관리까지 한 곳에서 해결하세요.</p>
+      <div class="hero-cta">
+        <a href="https://play.google.com/store/apps/details?id=kr.caretrip.app" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><span>📲</span><span data-i18n="hero_cta1">앱 다운로드</span></a>
+        <a href="treatments.html" class="btn btn-ghost btn-lg" data-i18n="hero_cta2">추천 시술 보기</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="carousel" id="carousel">
+        <div class="c-track" id="cTrack"></div>
+        <button class="c-btn prev" id="cPrev" aria-label="prev">‹</button>
+        <button class="c-btn next" id="cNext" aria-label="next">›</button>
+        <div class="c-dots" id="cDots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats"><div class="wrap">
+  <div class="stat"><b>4+</b><span data-i18n="stat1">진료 분야 네트워크</span></div>
+  <div class="stat"><b>100%</b><span data-i18n="stat2">일본어 대응 지원</span></div>
+  <div class="stat"><b>1:1</b><span data-i18n="stat3">LINE 컨시어지</span></div>
+  <div class="stat"><b>0→100</b><span data-i18n="stat4">예약부터 사후관리까지</span></div>
+</div></section>
+
+<!-- ABOUT PREVIEW -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="home_about_eyebrow">케어트립이란?</span></div>
+    <div class="about-copy">
+      <p class="main" data-i18n="home_about_main">검증된 의료기관과 최적의 시술을 연결하는, <span class="hl">새로운 한국 의료 여행의 기준</span>.</p>
+      <p class="sub" data-i18n="home_about_sub">안전성과 진료 실적을 검증한 의료기관, 짧은 체류에도 가능한 시술만 엄선했습니다. 병원 선택부터 예약·통역·귀국 후 관리까지 전 과정을 일본어로 안내합니다.</p>
+      <p style="margin-top:22px"><a href="about.html" class="btn btn-ghost" data-i18n="home_more">자세히 보기 →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALTIES -->
+<section class="pad soft">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="sp_eyebrow">SPECIALTIES</span><h2 data-i18n="sp_title">진료 분야</h2><p data-i18n="sp_sub">피부과·성형외과·치과·한방 중 관심 분야를 고르면 맞는 병원과 인기 시술을 바로 안내합니다</p></div>
+    <div class="spec-grid">
+      <a class="spec-card" href="hospitals.html?dept=derm"><img class="spec-img" src="img/beauty-derm.jpg" alt="피부과" loading="lazy"><h3 data-i18n="sp1_t">피부과</h3><p data-i18n="sp1_d">물광·리프팅·레이저 등 여행 중 받을 수 있는 인기 미용 시술.</p><span class="cnt" data-i18n="sp1_c">인기 시술 다수</span></a>
+      <a class="spec-card" href="hospitals.html?dept=women"><img class="spec-img" src="img/beauty-plastic.jpg" alt="성형외과" loading="lazy"><h3 data-i18n="sp2_t">성형외과</h3><p data-i18n="sp2_d">쌍꺼풀·코·윤곽 등 자연스러운 결과를 위한 정교한 성형.</p><span class="cnt" data-i18n="sp2_c">전문의 상담</span></a>
+      <a class="spec-card" href="hospitals.html?dept=dental"><img class="spec-img" src="img/beauty-dental.jpg" alt="치과" loading="lazy"><h3 data-i18n="sp3_t">치과</h3><p data-i18n="sp3_d">미백·라미네이트·교정·임플란트까지 합리적인 가격에.</p><span class="cnt" data-i18n="sp3_c">당일 상담 가능</span></a>
+      <a class="spec-card" href="hospitals.html?dept=oriental"><img class="spec-img" src="img/beauty-oriental.jpg" alt="한방" loading="lazy"><h3 data-i18n="sp4_t">한방</h3><p data-i18n="sp4_d">한방 다이어트·리프팅·붓기 케어 등 K-한방 힐링.</p><span class="cnt" data-i18n="sp4_c">힐링 케어</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="fd_eyebrow">SELF FINDER</span><h2 data-i18n="fd_title">간편 시술 찾기</h2><p data-i18n="fd_sub">진료 분야와 시술을 선택하면 예상 비용과 추천 제휴 병원을 바로 안내합니다</p></div>
+    <div class="finder-box">
+      <div class="fd-steps">
+        <div class="fd-step on" id="fdStep1"><b>STEP 1</b><span data-i18n="fd_s1">진료 분야</span></div>
+        <div class="fd-step" id="fdStep2"><b>STEP 2</b><span data-i18n="fd_s2">시술 선택</span></div>
+        <div class="fd-step" id="fdStep3"><b>STEP 3</b><span data-i18n="fd_s3">예상 결과</span></div>
+      </div>
+      <div class="fd-panel" id="fdPanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS PREVIEW -->
+<section class="pad soft">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="home_treat_eyebrow">MONTHLY PICK</span><h2 data-i18n="home_treat_title">이달의 추천 시술</h2><p data-i18n="home_treat_sub">병원별 이벤트 가격과 권장 체류 일수까지 한눈에 비교하세요</p></div>
+    <div class="treat-grid" id="treatGrid"></div>
+    <p style="text-align:center;margin-top:34px"><a href="treatments.html" class="btn btn-primary" data-i18n="home_more">자세히 보기 →</a></p>
+  </div>
+</section>
+
+<!-- BENEFITS PREVIEW (coupons) -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="home_benefit_eyebrow">CARETRIP BENEFIT</span><h2 data-i18n="home_benefit_title">케어트립만의 특전</h2><p data-i18n="home_benefit_sub">첫 방문 할인 쿠폰부터 예약 대행, 귀국 후 사후관리까지</p></div>
+    <div class="coup-grid" id="couponGrid"></div>
+    <p style="text-align:center;margin-top:34px"><a href="benefits.html" class="btn btn-primary" data-i18n="home_more">자세히 보기 →</a></p>
+  </div>
+</section>
+
+<!-- HOSPITALS PREVIEW -->
+<section class="pad soft">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="home_hos_eyebrow">PARTNER CLINICS</span><h2 data-i18n="home_hos_title">검증된 제휴 병원</h2><p data-i18n="home_hos_sub">안전성과 진료 실적을 검증한 제휴 병원만 소개합니다</p></div>
+    <div class="hos-grid" id="hosGrid" data-limit="3"></div>
+    <p style="text-align:center;margin-top:34px"><a href="hospitals.html" class="btn btn-primary" data-i18n="home_hos_link">제휴 병원 모두 보기 →</a></p>
+  </div>
+</section>
+
+<!-- DOWNLOAD CTA -->
+<section class="pad cta" id="download">
+  <div class="wrap">
+    <h2 data-i18n="dl_title">지금, 안심 한국 의료 여행을 시작하세요</h2>
+    <p data-i18n="dl_sub">케어트립 앱을 설치하면 첫 방문 쿠폰과 웰컴 기프트를 바로 받을 수 있습니다.</p>
+    <div class="store-badges">
+      <a href="https://play.google.com/store/apps/details?id=kr.caretrip.app" target="_blank" rel="noopener" class="store"><span class="em">▶</span><span><small data-i18n="dl_gp1">GET IT ON</small><b>Google Play</b></span></a>
+      <span class="store store-soon"><span class="em"></span><span><small data-i18n="dl_as1">Coming soon</small><b>App Store</b></span><em class="soon-tag" data-i18n="dl_soon">준비중</em></span>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<!-- HOSPITAL MODAL -->
+<div class="modal" id="hosModal"><div class="modal-box">
+  <div class="modal-top"><button class="modal-close" id="modalClose" aria-label="close">✕</button><h3 id="mName"></h3><span class="dep" id="mDep"></span></div>
+  <div class="modal-body" id="mBody"></div>
+</div></div>
+</body>
+</html>

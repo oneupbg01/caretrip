@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>추천시술 | CareTrip 케어트립</title>
+<meta name="description" content="이달의 추천 시술과 한국 인기 시술, 목적별 의료관광 패키지를 소개합니다." />
+<link rel="stylesheet" href="assets/style.css" />
+<script defer src="assets/app.js"></script>
+</head>
+<body data-page="treatments">
+<div id="site-header"></div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow" data-i18n="tr_month_eyebrow">MONTHLY PICK</span>
+    <h1 data-i18n="tr_hero_t">추천 시술</h1>
+    <p data-i18n="tr_hero_p">물광주사·리프팅·미백·임플란트 등 인기 시술을 병원별 이벤트 가격과 함께 비교하고, 체류 일정에 맞는 시술을 골라 예약하세요.</p>
+    <div class="crumb"><a href="index.html">HOME</a> · <span data-i18n="nav_treat">추천시술</span></div>
+  </div>
+</section>
+
+<!-- 이달의 추천시술 -->
+<section class="pad">
+  <div class="wrap">
+    <div class="treat-grid" id="treatGrid"></div>
+    <p style="text-align:center;margin-top:34px"><a href="hospitals.html" class="btn btn-ghost" data-i18n="tr_hos_link">이 시술이 가능한 제휴 병원 보기 →</a></p>
+  </div>
+</section>
+
+<!-- 한국 인기시술 -->
+<section class="pad soft">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="tr_pop_eyebrow">TRENDING</span><h2 data-i18n="tr_pop_title">한국 인기 시술 #키워드</h2><p data-i18n="tr_pop_sub">SNS에서 자주 언급되는 키워드로 시술을 찾아보세요</p></div>
+    <div class="tags" id="popTags"></div>
+  </div>
+</section>
+
+<!-- 추천 패키지 -->
+<section class="pad">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow" data-i18n="tr_pkg_eyebrow">PACKAGE</span><h2 data-i18n="tr_pkg_title">추천 패키지</h2><p data-i18n="tr_pkg_sub">공항 픽업·숙박·통역·사후관리까지 포함된 안심 패키지</p></div>
+    <div class="pkg-grid" id="pkgTiers"></div>
+    <p class="coup-note" style="text-align:center;margin-top:24px;color:var(--muted);font-size:14px" data-i18n="pk_note">※ 표시 가격은 예상 금액이며, 시술 내용·병원에 따라 변동됩니다. 정확한 비용은 상담 후 안내드립니다.</p>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<div class="modal" id="hosModal"><div class="modal-box">
+  <div class="modal-top"><button class="modal-close" id="modalClose" aria-label="close">✕</button><h3 id="mName"></h3><span class="dep" id="mDep"></span></div>
+  <div class="modal-body" id="mBody"></div>
+</div></div>
+</body>
+</html>
